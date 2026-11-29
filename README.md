@@ -1,38 +1,30 @@
 # Harshil Agrawal
 
-**MS Data Science @ Virginia Tech** · Data & AI Engineering · Applied ML Research
+MS Data Science at Virginia Tech, Modeling and Algorithms track. I build ML systems end to end, from the model through the API, tests and deployment, and I report what the numbers do and don't prove.
 
-I build data and AI systems that go from an ambiguous business problem to a deployed, testable product — then study how they behave in the real world.
+**Looking for a Summer 2027 Data Science or ML internship, anywhere in the US.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-harshil--portfolio.duckdns.org-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://harshil-portfolio.duckdns.org/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshil--agrawal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshil-agrawal)
-[![Email](https://img.shields.io/badge/Email-harshilshailesh%40vt.edu-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:harshilshailesh@vt.edu)
+[Portfolio](https://harshil-portfolio.duckdns.org/) · [LinkedIn](https://www.linkedin.com/in/harshil-agrawal) · [harshilshailesh@vt.edu](mailto:harshilshailesh@vt.edu)
 
----
+## Start here
 
-### What I've shipped
-
-| Project | What it does | Proof |
+| Project | What it is | Evidence |
 |---|---|---|
-| [**Banking PII Protection**](https://github.com/Harshil411/banking_PII) | Local-first FastAPI + React service that extracts and anonymizes banking PII (Aadhaar, PAN, IFSC, cards, accounts) with two Hugging Face token-classification models and schema-based validation | **0.866 micro-F1** across 32,017 labeled entities — zero data leaves the machine |
-| [**Portfolio + ML Microservice**](https://github.com/Harshil411/portfolio) | FastAPI portfolio with a live Random Forest defect-prediction endpoint, Dockerized and deployed on GCP with CI/CD | Production ML serving on an Always-Free VM — [live demo](https://harshil-portfolio.duckdns.org/) |
-| [**DeepRL Trading System**](https://github.com/Harshil411/DeepRL-Trading-System) | Hybrid LSTM forecasting + Deep RL (PPO, DQN, SAC) trade execution with a multimodal pipeline of prices, technicals, and news sentiment | **~1.8 Sharpe** on NIFTY-50 backtests — basis of my IEEE ICCICT 2026 paper |
+| [Mortgage PII Service](https://github.com/Harshil411/mortgage-pii-service) | Finds and anonymizes PII in mortgage documents with local Hugging Face token-classification models behind a FastAPI and React app. Nothing leaves the machine. | 0.977 strict micro-F1, 0.981 precision and 0.974 recall on 2,070 labelled spans across 120 held-out synthetic documents. 267 tests, eval gate in CI. |
+| [NexTriage](https://github.com/Harshil411/nextriage) | ER triage decision support that pairs a calibrated severity classifier with a bed, physician and time-slot optimizer. Built with Siddharth Pal and Vasu Patel. | 263 tests with an 85% coverage floor. Outcome and protected attributes are never model inputs. |
+| [Autonomous Data Pipeline Builder](https://github.com/Harshil411/autonomous-data-pipeline-builder) | Turns a plain-English data request into a tested, versioned data pipeline. Built with Siddharth Pal and Vasu Patel. | Five agents (planner, stage coder, tester, debugger, validator) under a LangGraph state machine, with an 8-request benchmark suite. |
+| [Portfolio + ML microservice](https://github.com/Harshil411/portfolio) | FastAPI site with a live Random Forest defect-prediction endpoint, Dockerized and deployed on GCP with CI/CD. | [Live demo](https://harshil-portfolio.duckdns.org/) |
 
-### Industry work (employer-owned)
+## Research
 
-- **LLM-powered conversational ordering platform** — owned development and Azure deployment of a WhatsApp platform for pharmaceutical distribution at **Prowess Consulting**: Azure OpenAI intent classification across a **1,500+ product** catalog, cart editing, out-of-stock substitutes, Snowflake conversation logging, and automated test + reporting pipelines. 24/7 operation.
-- **SalesVitals analytics stack** — consolidated multiple APIs into a FastAPI data product for field reps, then engineered a **SQLite snapshot workflow with GitHub Actions validation** that eliminated recurring high-cost Snowflake queries.
+**A Hybrid LSTM + Deep Reinforcement Learning Framework for Enterprise-Grade Decision Support and Automated Trading**, accepted at IEEE ICCICT 2026, forthcoming. I trained the LSTM forecaster in PyTorch and the PPO, DQN and SAC agents on NIFTY 50 data. Code is in [DeepRL-Trading-System](https://github.com/Harshil411/DeepRL-Trading-System), my fork of the project's shared repository.
 
-### Research
+## Industry work, employer-owned code
 
-**A Hybrid LSTM + Deep Reinforcement Learning Framework for Enterprise-Grade Decision Support and Automated Trading** — *IEEE ICCICT 2026 (accepted, forthcoming)*.
-Separates LSTM forecasting from PPO/DQN/SAC execution for interpretable, risk-aware decisions; fuses market prices, technical indicators, and news sentiment.
+**Prowess Consulting.** Built an LLM-powered WhatsApp ordering assistant for pharmaceutical distribution, with Azure OpenAI intent classification over a 1,500+ product catalog, cart editing, out-of-stock substitutes and Snowflake conversation logging. Also built SalesVitals, a FastAPI data product for field reps that replaced recurring high-cost Snowflake queries with a validated SQLite snapshot workflow.
 
-### Stack
+## Now
 
-`Python` `SQL` `Java` `C/C++` `JavaScript` · `FastAPI` `Pandas` `NumPy` `Scikit-learn` `PyTorch` · `Azure OpenAI` `Hugging Face` `LSTM` `PPO/DQN/SAC` · `Snowflake` `SQLite` `MongoDB` `Azure` `Docker` `GitHub Actions` `Power BI`
+Building a causal study of NYC congestion pricing.
 
----
-
-<sub>📍 Blacksburg, VA · Open to Graduate Assistantships and on-campus roles at Virginia Tech</sub>
-
+`Python` `SQL` `PyTorch` `scikit-learn` `Hugging Face` `FastAPI` `Docker` `GitHub Actions` `Snowflake` `Azure OpenAI` `GCP`
