@@ -12,7 +12,7 @@
 <p align="center"><b>Looking for a Summer 2027 Data Science or ML internship, anywhere in the US.</b></p>
 
 <p align="center">
-  <a href="https://harshil-portfolio.duckdns.org/"><img src="https://img.shields.io/badge/Portfolio-0b5cad?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://harshilagrawal.com/"><img src="https://img.shields.io/badge/Portfolio-0b5cad?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/harshil-agrawal"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:harshilshailesh@vt.edu"><img src="https://img.shields.io/badge/Email-861f41?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -26,7 +26,7 @@
 | [NexTriage](https://github.com/Harshil411/nextriage) | ER triage decision support that pairs a calibrated severity classifier with a bed, physician and time-slot optimizer. Built with Siddharth Pal and Vasu Patel. | **263** tests with an 85% coverage floor. Outcome and protected attributes are never model inputs. |
 | [Autonomous Data Pipeline Builder](https://github.com/Harshil411/autonomous-data-pipeline-builder) | Turns a plain-English data request into a tested, versioned data pipeline. Built with Siddharth Pal and Vasu Patel. | **5** agents (planner, stage coder, tester, debugger, validator) under a LangGraph state machine, with an 8-request benchmark suite. |
 | [Grants Team Builder](https://github.com/Harshil411/grants-team-builder) | Streamlit app that harvests about 1,470 open grants.gov solicitations and proposes a Virginia Tech College of Science faculty team for any one of them. Code picks the team; the LLM only turns the solicitation into search areas and explains the result. | **0.83** department precision on 13 real solicitations, against 0.69 for a no-LLM baseline. 8 of 8 planted errors caught by a code verifier. 164 tests. |
-| [Portfolio + ML microservice](https://github.com/Harshil411/portfolio) | FastAPI site with a live Random Forest defect-prediction endpoint, Dockerized and deployed on GCP with CI/CD. | [Live demo](https://harshil-portfolio.duckdns.org/) |
+| [Portfolio + ML microservice](https://github.com/Harshil411/portfolio) | FastAPI site with a live Random Forest defect-prediction endpoint, Dockerized and deployed on GCP with CI/CD. | [Live demo](https://harshilagrawal.com/) |
 
 ## Tech stack
 
